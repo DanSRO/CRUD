@@ -51,6 +51,7 @@
     "sass": "^1.96.0"
   },
   "resolutions": {
+    "domutils": "^4.1.0",
     "glob": "^10.4.5",
     "node-forge": "1.4.0",
     "qs": "^6.15.2",
